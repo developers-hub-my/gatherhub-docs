@@ -49,6 +49,10 @@ Click **Issue** on the participant's row and confirm.
 2. Click **Issue N Certificates**
 3. Check the count in **Confirm Bulk Issuance** and click **Issue Certificates**
 
+### Automatically
+
+Switch on **Auto-issue when eligible** in **Settings** and save. Once the event has ended, GatherHub issues a certificate every hour to each participant who meets your rules and doesn't have one yet. It runs for 7 days after the event ends. You can still issue by hand at any time.
+
 Each participant gets an email with their certificate as soon as it is issued. They can also find it under [My Certificates](/docs/my-certificates) in the app, once certificates are switched on for the event.
 
 {% callout title="Already issued" %}
@@ -95,6 +99,7 @@ Every certificate gets a unique number that starts with your **Certificate Numbe
 |---------|-------|
 | The **Issue** tab says **No certificate templates** | Create a template under **Templates** first |
 | Participants don't see Certificates in the app | **Issue certificates for this event** is off. Switch it on in **Settings** and save |
+| Auto-issue didn't send anything | The event must have ended, the switch must be saved on, a template must exist, and participants must meet the rules. Events that sell certificates issue only to buyers |
 | A participant isn't eligible | Compare their attendance with your **Eligibility Rules**. Remove or relax a rule, then issue again |
 | A participant didn't get the email | Ask them to check spam, or download the certificate from **Issued** and send it yourself |
 

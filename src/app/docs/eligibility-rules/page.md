@@ -29,8 +29,9 @@ Each rule has four fields:
 | Field | What it means |
 |-------|---------------|
 | **Type** | What to count: **Session Attendance**, **Activity Completion** or **Kit Collection** |
-| **Condition** | **Minimum Count**, **Percentage** or **All Items** |
+| **Condition** | **Minimum Count**, **All Items** or **Specific Items**. Session Attendance also has **Percentage** |
 | **Value** | The number for **Minimum Count**, or the percent for **Percentage** |
+| **Which …?** | For **Specific Items**: tick the sessions, activities or kit items. The participant must complete every one ticked |
 | **Description** | A short label, e.g. "Attend 3 sessions" |
 
 A participant must pass **every** rule to be eligible.
@@ -42,6 +43,7 @@ A participant must pass **every** rule to be eligible.
 | Attend at least 3 sessions | Session Attendance | Minimum Count | 3 |
 | Attend 80% of sessions | Session Attendance | Percentage | 80 |
 | Complete every activity | Activity Completion | All Items | — |
+| Attend the keynote and the workshop | Session Attendance | Specific Items | tick both |
 | Collect at least one kit item | Kit Collection | Minimum Count | 1 |
 
 Attendance comes from session check-ins, activity completions and kit collection recorded during the event. See [Attendance Tracking](/docs/attendance-tracking).
