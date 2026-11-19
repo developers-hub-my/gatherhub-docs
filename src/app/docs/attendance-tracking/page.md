@@ -161,19 +161,22 @@ Define which sessions/activities count:
 
 Link attendance to certificates:
 
-1. Go to **Certificates** > **Eligibility Rules**
-2. Set attendance requirements:
-   - Minimum check-in percentage
-   - Required sessions
-   - Required activities
+1. Go to **Certificates** > **Settings** > **Eligibility Rules**
+2. Click **Add Rule** and set the attendance requirement, for example:
+   - **Session Attendance**, **Percentage**, 80
+   - **Session Attendance**, **Minimum Count**, 3
+   - **Activity Completion**, **All Items**
+3. Click **Save Settings**
+
+See [Eligibility Rules](/docs/eligibility-rules).
 
 ### Example Requirements
 
 | Requirement | Setting |
 |-------------|---------|
-| Minimum 80% attendance | Sessions: 80% |
-| All mandatory sessions | Mark sessions as required |
-| Complete all workshops | Activities: 100% |
+| Minimum 80% attendance | Session Attendance · Percentage · 80 |
+| Every session | Session Attendance · All Items |
+| Complete all workshops | Activity Completion · All Items |
 
 ---
 

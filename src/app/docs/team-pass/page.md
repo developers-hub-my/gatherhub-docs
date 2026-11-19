@@ -18,11 +18,11 @@ A team pass is one ticket for several people. The buyer pays once and names thei
 4. Set the price for the whole pass
 5. Save the ticket type
 
-{% figure src="/images/features/teampass-02-people-per-ticket.jpg" alt="Ticket type form with the Capacity (seats) and People per ticket fields and their help text" caption="People per ticket above 1 makes a team pass." /%}
+{% figure src="/images/features/teampass-02-people-per-ticket.jpg" alt="Edit ticket type window for Team of 3 with Capacity 60 and People per ticket 3" caption="People per ticket above 1 makes a team pass." /%}
 
 The ticket list shows the pass with a **Team of 3** badge.
 
-{% figure src="/images/features/teampass-01-ticket-types.jpg" alt="Ticket Types list with a Team Pass (3 people) ticket at RM 120" caption="A three-person team pass in the ticket list." /%}
+{% figure src="/images/features/teampass-01-ticket-types.jpg" alt="Tickets & Pricing list with a Team of 3 ticket at RM 500" caption="A three-person team pass shows a Team of 3 badge." /%}
 
 {% callout title="Capacity counts people" %}
 **Capacity (seats)** counts people, not passes. A capacity of 30 on a 3-person pass sells 10 passes.

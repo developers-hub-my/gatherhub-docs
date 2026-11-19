@@ -48,9 +48,9 @@ You land on **Event Home**. Its setup checklist shows what is left before you ca
 
 The wizard creates three paid ticket types (Early Bird, Standard, VIP). Edit or delete the ones you don't need. If you expect walk-ins, open **Tickets & Pricing → Add ticket type**, name it (for example "Walk-in / Guest"), set the price to **0**, set a capacity and save.
 
-{% figure src="/images/guides/08-organiser-add-free-ticket.jpg" alt="Add ticket type form with name Walk-in / Guest, price 0 and capacity" caption="A free ticket type for walk-ins." /%}
+{% figure src="/images/guides/08-organiser-add-free-ticket.jpg" alt="Add ticket type window with name, price, description, capacity, people per ticket and Who can buy?" caption="The Add ticket type window. For walk-ins, set the price to 0." /%}
 
-{% figure src="/images/guides/09-organiser-ticket-types.jpg" alt="Ticket Types list with Early Bird, Standard, VIP and a free Walk-in / Guest ticket" caption="The free ticket shows a FREE badge." /%}
+{% figure src="/images/guides/09-organiser-ticket-types.jpg" alt="Tickets & Pricing list with Standard (early bird), Student (Verified only), Team of 3 and a free Walk-in / Guest ticket" caption="The free ticket shows a Free badge." /%}
 
 {% callout type="warning" title="Check the default prices" %}
 The three default tickets come with sample prices (RM50, RM100, RM200). Change or delete them before you publish.

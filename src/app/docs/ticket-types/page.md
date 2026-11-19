@@ -30,9 +30,9 @@ To sell one ticket that admits several people, see [Team Pass](/docs/team-pass).
 1. Open your event and click **Tickets & Pricing** in the sidebar (under **Build**)
 2. Click **Add ticket type**. The form opens in a window over the list
 
-{% figure src="/images/guides/08-organiser-add-free-ticket.jpg" alt="Add ticket type form with name, price, early bird price, description and capacity" caption="Adding a free Walk-in / Guest ticket (price 0)." /%}
+{% figure src="/images/guides/08-organiser-add-free-ticket.jpg" alt="Add ticket type window with name, price, early bird price, description, capacity and people per ticket" caption="The Add ticket type window." /%}
 
-{% figure src="/images/guides/09-organiser-ticket-types.jpg" alt="Ticket Types list with Early Bird, Standard, VIP and a free Walk-in / Guest ticket" caption="Ticket types. Free tickets show a FREE badge." /%}
+{% figure src="/images/guides/09-organiser-ticket-types.jpg" alt="Tickets & Pricing list with Standard (early bird), Student (Verified only), Team of 3 and a free Walk-in / Guest ticket" caption="Badges show early bird, verified-only, team and free tickets at a glance." /%}
 
 ### Ticket Settings
 
@@ -87,6 +87,8 @@ Each ticket type is either open or restricted:
 |--------|--------------|
 | **Anyone** | Every buyer can pick this ticket |
 | **Only verified people** | Buyers prove they belong before they can buy, e.g. with a code sent to their university or company email |
+
+{% figure src="/images/features/tickets-who-can-buy.jpg" alt="Who can buy? set to Only verified people, with Malaysian institutions ticked, the Add your own email domains field and Tickets per verified person" caption="Only verified people, using the ready-made Malaysian institutions list." /%}
 
 With **Only verified people**, tick one or more ways to verify. You can mix them:
 

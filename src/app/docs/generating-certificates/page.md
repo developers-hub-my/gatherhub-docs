@@ -3,10 +3,10 @@ title: Generating Certificates
 nextjs:
   metadata:
     title: Generating Certificates
-    description: Generate and distribute certificates to eligible participants in GatherHub.
+    description: Issue certificates to eligible participants, download them, and revoke them in GatherHub.
 ---
 
-Generate professional certificates for participants who meet your eligibility requirements, individually or in bulk. {% .lead %}
+Issue certificates to participants who met your eligibility rules, one at a time or in bulk. {% .lead %}
 
 ---
 
@@ -16,352 +16,92 @@ Generate professional certificates for participants who meet your eligibility re
 
 | Tab | What it's for |
 |-----|---------------|
-| **Settings** | Turn on **Issue certificates for this event** (this also shows Certificates to attendees in the app). Expiry, scoring and QR options sit under **Advanced** |
+| **Settings** | Turn on **Issue certificates for this event** (this also shows Certificates to attendees in the app), set the certificate number prefix and public QR verification, and add **Eligibility Rules**. Expiry, scoring and bonus points, and the verification QR's position sit under **Advanced** |
 | **Templates** | Design the certificate |
-| **Issue** | Issue certificates to participants |
+| **Issue** | See who is eligible and issue certificates |
 | **Issued** | See, download or revoke what was issued |
 
 Crew who can only issue certificates see the **Issue** and **Issued** tabs.
 
----
-
-## Generation Options
-
-| Option | Use Case |
-|--------|----------|
-| Bulk Generation | All eligible participants at once |
-| Individual Generation | One participant at a time |
-| Regeneration | Update existing certificates |
+{% figure src="/images/features/certificates-settings.jpg" alt="Certificates page with the Settings, Templates, Issue and Issued tabs, the Issue certificates for this event switch on, General Settings and Eligibility Rules" caption="Certificates → Settings." /%}
 
 ---
 
-## Bulk Certificate Generation
+## Before You Issue
 
-### Prerequisites
-
-Before generating:
-
-- Certificate template configured
-- Eligibility rules set
-- Attendance data complete
-- Event completed
-
-### Generation Process
-
-1. Go to **Certificates**
-2. Click **Generate Certificates**
-3. Select template (if multiple)
-4. Review eligible participants
-5. Click **Generate All**
-
-### What Happens
-
-1. System checks eligibility
-2. Certificates are generated
-3. Each gets unique number
-4. Stored in participant records
-5. Ready for distribution
+1. **Settings**: switch on **Issue certificates for this event** and click **Save Settings**
+2. **Settings → Eligibility Rules**: add the rules participants must meet. With no rules, every participant is eligible. See [Eligibility Rules](/docs/eligibility-rules)
+3. **Templates**: create at least one template. The **Issue** tab asks you to create one first if there are none. See [Certificate Templates](/docs/certificate-templates)
 
 ---
 
-## Individual Generation
+## Issuing Certificates
 
-### When to Use
+Open **Certificates → Issue**. The cards at the top show **Total Participants**, **Certificates Issued** and **Pending**. Filter the list by status (**All Status**, **Not Issued**, **Already Issued**) and by template.
 
-- Late additions
-- Special circumstances
-- Testing templates
-- VIP certificates
+### One Participant
 
-### How to Generate
+Click **Issue** on the participant's row and confirm.
 
-1. Go to **Participants**
-2. Select participant
-3. Click **Certificates** tab
-4. Click **Generate Certificate**
-5. Select template
-6. Confirm generation
+### Several Participants
 
----
+1. Tick the participants you want
+2. Click **Issue N Certificates**
+3. Check the count in **Confirm Bulk Issuance** and click **Issue Certificates**
 
-## Certificate Preview
+Each participant gets an email with their certificate as soon as it is issued. They can also find it under [My Certificates](/docs/my-certificates) in the app, once certificates are switched on for the event.
 
-### Before Generation
-
-Preview certificates:
-
-1. Go to **Certificates** > **Preview**
-2. Select a participant
-3. View rendered certificate
-4. Check all fields
-
-### What to Verify
-
-- Participant name renders correctly
-- Event details accurate
-- Dates formatted properly
-- QR code positioned correctly
-- Text is readable
-
----
-
-## Generation Queue
-
-### For Large Events
-
-Bulk generation uses a queue:
-
-1. Job is queued
-2. Certificates generate in background
-3. Progress shown on dashboard
-4. Notification when complete
-
-### Monitoring Progress
-
-| Status | Meaning |
-|--------|---------|
-| Queued | Waiting to process |
-| Processing | Currently generating |
-| Completed | Successfully generated |
-| Failed | Error occurred |
-
----
-
-## Certificate Distribution
-
-### Download Options
-
-Participants can download:
-
-| Format | Description |
-|--------|-------------|
-| PDF | Standard certificate format |
-| PNG | Image format |
-
-### Distribution Methods
-
-| Method | Description |
-|--------|-------------|
-| Email | Send certificate via email |
-| Portal | Available in participant portal |
-| Direct Download | Download link |
-
----
-
-## Email Distribution
-
-### Sending Certificates
-
-1. Go to **Certificates**
-2. Select generated certificates
-3. Click **Send by Email**
-4. Customize message (optional)
-5. Send
-
-### Email Contents
-
-- Congratulations message
-- Certificate attached (PDF)
-- Download link for portal access
-- Verification information
-
----
-
-## Participant Portal Access
-
-### How Participants Access
-
-1. Log in to participant portal
-2. Go to **My Certificates**
-3. View issued certificates
-4. Download in preferred format
-
-### Portal Features
-
-- View all certificates
-- Download PDF or PNG
-- Share verification link
-- View certificate details
-
----
-
-## Regeneration
-
-### When to Regenerate
-
-- Template updates
-- Data corrections
-- Error fixes
-- Format changes
-
-### How to Regenerate
-
-1. Go to **Certificates**
-2. Select certificates to regenerate
-3. Click **Regenerate**
-4. Confirm (overwrites existing)
-
-{% callout type="warning" title="Regeneration caution" %}
-Regenerating keeps the same certificate number but updates content. Previously downloaded certificates may differ.
+{% callout title="Already issued" %}
+A participant who already has a certificate shows **View** instead of **Issue**. It takes you to the **Issued** tab.
 {% /callout %}
+
+---
+
+## Issued Certificates
+
+Open **Certificates → Issued** to see every certificate for the event, with **Total Certificates**, **Active** and **Revoked** counts. Filter by **Active** or **Revoked**.
+
+For each certificate you can:
+
+| Icon | What it does |
+|------|--------------|
+| Eye (**Preview**) | Open the certificate in a new tab |
+| Download arrow | **Download PDF** or **Download PNG** |
+| Red cross (**Revoke**) | Withdraw it (see below) |
+
+**Issue More** takes you back to the **Issue** tab.
+
+---
+
+## Revoking a Certificate
+
+1. In **Issued**, click the red cross (**Revoke**) on the certificate's row
+2. Enter the **Reason for revocation**
+3. Click **Revoke Certificate**
+
+A revoked certificate stays in the list under **Revoked**, and verifying it by QR or certificate number shows it as no longer valid.
 
 ---
 
 ## Certificate Numbers
 
-### Unique Identifiers
-
-Each certificate has a unique number following the format: `CERT-EVENT-YEAR-SEQUENCE`
-
-Example: `CERT-WORKSHOP-2024-00001`
-
-### Number Uses
-
-- Verification reference
-- Record keeping
-- Duplicate detection
-- Audit trail
-
----
-
-## Batch Operations
-
-### Bulk Actions
-
-| Action | Description |
-|--------|-------------|
-| Generate All | Generate for all eligible |
-| Send All | Email all generated |
-| Download All | ZIP file with all PDFs |
-| Revoke All | Remove all certificates |
-
-### Filtering Before Action
-
-1. Filter eligible participants
-2. Select specific group
-3. Apply batch action
-4. Confirm
-
----
-
-## Certificate Management
-
-### View Issued Certificates
-
-1. Go to **Certificates**
-2. Click **Issued**
-3. View list of all certificates
-
-### Certificate Record
-
-| Field | Description |
-|-------|-------------|
-| Number | Unique identifier |
-| Participant | Recipient name |
-| Template | Which template used |
-| Generated | Generation date |
-| Status | Active/Revoked |
-
----
-
-## Revoking Certificates
-
-### When to Revoke
-
-- Issued in error
-- Eligibility revoked
-- Participant request
-- Fraud detected
-
-### How to Revoke
-
-1. Find certificate
-2. Click **Revoke**
-3. Enter reason
-4. Confirm
-
-### After Revocation
-
-- Certificate marked as revoked
-- Verification page shows revoked status
-- Audit trail maintained
-
----
-
-## Quality Assurance
-
-### Before Mass Generation
-
-1. Generate test certificate
-2. Verify all fields
-3. Check formatting
-4. Test QR code
-5. Review print quality
-
-### Spot Checks
-
-After generation:
-
-- Sample random certificates
-- Verify participant data
-- Check for duplicates
-- Confirm eligibility
+Every certificate gets a unique number that starts with your **Certificate Number Prefix** (set in **Settings**, default `CERT`). Anyone can check a number or scan the QR on the certificate when **Public verification** is on. See [Certificate Verification](/docs/certificate-verification).
 
 ---
 
 ## Troubleshooting
 
-### Generation failed
-
-1. Check error message
-2. Verify template is valid
-3. Check participant data
-4. Review system logs
-5. Try regenerating
-
-### Certificate looks wrong
-
-1. Check template design
-2. Verify field mappings
-3. Check character limits
-4. Test with different names
-
-### Participant didn't receive email
-
-1. Verify email address
-2. Check spam folder
-3. Review email logs
-4. Resend manually
-
----
-
-## Best Practices
-
-### Timing
-
-- Wait until event ends
-- Ensure all check-ins recorded
-- Verify eligibility data
-- Allow time for corrections
-
-### Quality
-
-- Test with sample certificates
-- Review before mass sending
-- Have backup of all certificates
-- Document generation date
-
-### Communication
-
-- Inform participants when available
-- Provide download instructions
-- Include verification info
-- Set expectations on timeline
+| Problem | Check |
+|---------|-------|
+| The **Issue** tab says **No certificate templates** | Create a template under **Templates** first |
+| Participants don't see Certificates in the app | **Issue certificates for this event** is off. Switch it on in **Settings** and save |
+| A participant isn't eligible | Compare their attendance with your **Eligibility Rules**. Remove or relax a rule, then issue again |
+| A participant didn't get the email | Ask them to check spam, or download the certificate from **Issued** and send it yourself |
 
 ---
 
 ## Next Steps
 
-- [Set up verification](/docs/certificate-verification) page
+- [Set up verification](/docs/certificate-verification)
 - [Configure eligibility](/docs/eligibility-rules) rules
 - [Design templates](/docs/certificate-templates)
