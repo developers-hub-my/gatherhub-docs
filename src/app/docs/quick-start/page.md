@@ -70,10 +70,10 @@ You can also pick an **Event Category** and tags. Click **Skip** if you want to 
 
 Tickets are not part of the wizard. Add at least one ticket type after the event is created:
 
-1. In the event menu, go to **Ticket Types**
-2. Click **Add Ticket Type**
+1. In the event menu, go to **Tickets & Pricing**
+2. Click **Add ticket type**
 3. Enter the ticket details:
-   - **Ticket Name** - e.g., "General Admission", "VIP", "Student"
+   - **Name** - e.g., "General Admission", "VIP", "Student"
    - **Price (RM)** - Set to 0 for free tickets
    - **Capacity** - Maximum tickets available (leave blank for unlimited)
 4. Click **Create Ticket Type**
@@ -144,5 +144,5 @@ Your basic event is ready. Here are some features to explore:
 | View registrations | Event menu > Participants |
 | Check in attendees | Event menu > On-site Check-In, or the GatherHub app > Crew > Scan |
 | Send emails | Event menu > Blast Emails |
-| Generate certificates | Event menu > Issue Certificates |
+| Generate certificates | Event menu > Certificates > Issue |
 | View reports | Event menu > Reports Overview |

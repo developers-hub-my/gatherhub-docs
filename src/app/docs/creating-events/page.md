@@ -143,7 +143,7 @@ The event menu groups your tools by phase:
 
 | Group | What you'll find |
 |-------|------------------|
-| Build | Home, Details, Location, Media, SEO, Features, Ticket Types, Custom Fields, Sessions, Activities, Speakers |
+| Build | Home, Details, Location, Media, SEO, Features, Tickets & Pricing, Custom Fields, Sessions, Activities, Speakers |
 | Grow | Marketing, Referrals, Blast Emails, Discount Codes, Sponsors |
 | Sell | Orders, Left Checkout, Registration Approvals, Payment Approvals, Refund Requests, Earnings, Payment Settings |
 | Run | On-site Check-In, Online QR Check-In, Gates, Participants, Crew Members, Polls, Q&A |

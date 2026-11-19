@@ -16,7 +16,9 @@ Configure your event settings to control how your event operates, from registrat
 2. Select the event you want to configure
 3. Click **Details** in the event menu
 
-**Details** has these tabs: **Basic Information**, **Category**, **Organizer**, **Capacity**, **Early Bird**, **Registration** and **Refund Policy**. Each tab has its own save button.
+**Details** is one page with three sections: **Basic Information**, **Category & Tags** and **Organizer**. Each section has its own save button.
+
+Ticket-related settings live on **Tickets & Pricing** instead: early bird, registration and per-date capacity are under **Sales settings** there. The refund policy is on **Payment Settings**.
 
 ---
 
@@ -29,7 +31,7 @@ Configure your event settings to control how your event operates, from registrat
 | Event Title | Basic Information | Event name displayed to participants |
 | Slug | Basic Information | URL-friendly identifier (auto-generated, can be customized) |
 | Description | Basic Information | Rich text event details |
-| Event Category and Tags | Category | Help people discover your event |
+| Event Category and Tags | Category & Tags | Help people discover your event |
 | Organizer Name, Organization, Organizer Bio, Contact Email, Contact Phone, Website | Organizer | Who is running the event, shown on the event page |
 
 ### Event Dates
@@ -61,20 +63,20 @@ Use ticket capacity to stop sales early. A ticket type that reaches its capacity
 | Setting | Where | Description |
 |---------|-------|-------------|
 | Max Participants | Basic Information | Overall event capacity. Self-registration stops when it's reached. Leave blank for unlimited |
-| Per-Date Capacity | Capacity | Cap registrations for each day of a multi-day event. Leave blank for unlimited |
-| Waitlist | Capacity | Turn on a waitlist for a date |
+| Per-date capacity | **Tickets & Pricing** > **Sales settings** | Cap registrations for each day of a multi-day event. Leave blank for unlimited |
+| Waitlist | **Tickets & Pricing** > **Sales settings** > **Per-date capacity** | Turn on a waitlist for a date |
 
 ### Registration Options
 
 | Option | Where | Description |
 |--------|-------|-------------|
-| Require organiser approval | **Ticket Types** | Registrations for that ticket land as pending until you approve them |
-| Enable Early Bird Pricing | Early Bird | Use each ticket's early bird price until the **Early Bird Deadline** |
-| Refund Policy | Refund Policy | Shown on the public event page |
+| Require organiser approval | **Tickets & Pricing** > ticket **Edit** > **More options** | Registrations for that ticket land as pending until you approve them |
+| Early bird pricing | **Tickets & Pricing** > **Sales settings** | Use each ticket's early bird price until the **Early Bird Deadline** |
+| Refund Policy | **Payment Settings** | Shown on the public event page |
 
-**Quick registration** (Details → Registration) lets guests register for free tickets with only name, email and phone, without an account. Turn it on for events with walk-ins. Turn on **Allow guest checkout for paid tickets** as well to let guests buy paid tickets without an account. See [Quick Registration and Guest Checkout](/docs/quick-registration). A **data & privacy notice** here adds a required consent checkbox to the form.
+**Quick registration** (Tickets & Pricing → Sales settings → Registration) lets guests register for free tickets with only name, email and phone, without an account. Turn it on for events with walk-ins. Turn on **Allow guest checkout for paid tickets** as well to let guests buy paid tickets without an account. See [Quick Registration and Guest Checkout](/docs/quick-registration). A **data & privacy notice** here adds a required consent checkbox to the form.
 
-{% figure src="/images/guides/07-organiser-quick-registration.jpg" alt="Event Details, Registration tab, with the Quick registration switch and the data and privacy notice field" caption="Details → Registration." /%}
+{% figure src="/images/guides/07-organiser-quick-registration.jpg" alt="Registration settings with the Quick registration switch and the data and privacy notice field" caption="Tickets & Pricing → Sales settings → Registration → Edit." /%}
 
 ---
 

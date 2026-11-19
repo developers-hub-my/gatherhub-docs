@@ -12,15 +12,15 @@ A team pass is one ticket for several people. The buyer pays once and names thei
 
 ## Create a Team Pass
 
-1. Open your event and go to **Build → Ticket Types**
-2. Click **Add Ticket Type**, or **Edit** on an existing one
+1. Open your event and go to **Build → Tickets & Pricing**
+2. Click **Add ticket type**, or **Edit** on an existing one
 3. Set **People per ticket** to more than 1 (up to 10)
 4. Set the price for the whole pass
 5. Save the ticket type
 
 {% figure src="/images/features/teampass-02-people-per-ticket.jpg" alt="Ticket type form with the Capacity (seats) and People per ticket fields and their help text" caption="People per ticket above 1 makes a team pass." /%}
 
-The ticket list shows the pass with **Team pass: 3 people** when a capacity is set.
+The ticket list shows the pass with a **Team of 3** badge.
 
 {% figure src="/images/features/teampass-01-ticket-types.jpg" alt="Ticket Types list with a Team Pass (3 people) ticket at RM 120" caption="A three-person team pass in the ticket list." /%}
 

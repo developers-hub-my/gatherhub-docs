@@ -54,16 +54,16 @@ When the buyer gets more than one ticket and ticks **Enter different details for
 There is no separate form builder. The form is shaped by:
 
 1. **Custom Fields** in the event menu - your extra questions
-2. **Details** > **Registration** - quick registration and the data & privacy notice
+2. **Tickets & Pricing** > **Sales settings** > **Registration** - quick registration and the data & privacy notice
 
 ### Form Options
 
 | Option | Where | Description |
 |--------|-------|-------------|
 | Custom fields | **Custom Fields** | Add questions, mark them required, set the scope |
-| Quick registration | **Details** > **Registration** | Guests register for free tickets, and optionally buy paid tickets, without an account. See [Quick Registration and Guest Checkout](/docs/quick-registration) |
-| Data & privacy notice | **Details** > **Registration** | Shows your notice and adds a required consent checkbox |
-| Require organiser approval | **Ticket Types** | Registrations land as pending until you approve them |
+| Quick registration | **Tickets & Pricing** > **Sales settings** > **Registration** | Guests register for free tickets, and optionally buy paid tickets, without an account. See [Quick Registration and Guest Checkout](/docs/quick-registration) |
+| Data & privacy notice | **Tickets & Pricing** > **Sales settings** > **Registration** | Shows your notice and adds a required consent checkbox |
+| Require organiser approval | **Tickets & Pricing** > ticket **Edit** > **More options** | Registrations land as pending until you approve them |
 
 ---
 
@@ -147,9 +147,9 @@ There are no length or pattern rules beyond the field type.
 
 ### Adding a Notice
 
-1. Go to **Details** > **Registration**
+1. Go to **Tickets & Pricing**, and under **Sales settings** click **Edit** on **Registration**
 2. Write your **Data & privacy notice**: who collects the data, why, and who it's shared with
-3. Click **Save Registration Settings**
+3. Click **Save**
 
 ### What Participants See
 

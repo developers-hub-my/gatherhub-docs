@@ -46,7 +46,7 @@ You land on **Event Home**. Its setup checklist shows what is left before you ca
 
 ## Step 3: Add a free ticket for walk-ins
 
-The wizard creates three paid ticket types (Early Bird, Standard, VIP). Edit or delete the ones you don't need. If you expect walk-ins, open **Ticket Types → Add Ticket Type**, name it (for example "Walk-in / Guest"), set the price to **0**, set a capacity and save.
+The wizard creates three paid ticket types (Early Bird, Standard, VIP). Edit or delete the ones you don't need. If you expect walk-ins, open **Tickets & Pricing → Add ticket type**, name it (for example "Walk-in / Guest"), set the price to **0**, set a capacity and save.
 
 {% figure src="/images/guides/08-organiser-add-free-ticket.jpg" alt="Add ticket type form with name Walk-in / Guest, price 0 and capacity" caption="A free ticket type for walk-ins." /%}
 
@@ -60,11 +60,11 @@ The three default tickets come with sample prices (RM50, RM100, RM200). Change o
 
 ## Step 4: Turn on quick registration
 
-Open **Details → Registration** and switch on **Quick registration**. Guests on a free ticket can then register with only their name, email and phone. No account or password is needed.
+Open **Tickets & Pricing**, click **Edit** on **Registration** under **Sales settings**, and switch on **Quick registration**. Guests on a free ticket can then register with only their name, email and phone. No account or password is needed.
 
 You can also add a **data & privacy notice** here. When you do, attendees must tick a consent box to register.
 
-{% figure src="/images/guides/07-organiser-quick-registration.jpg" alt="Event Details, Registration tab, with the Quick registration switch on and the data and privacy notice field" caption="Details → Registration → Quick registration." /%}
+{% figure src="/images/guides/07-organiser-quick-registration.jpg" alt="Registration settings with the Quick registration switch on and the data and privacy notice field" caption="Tickets & Pricing → Sales settings → Registration." /%}
 
 ---
 

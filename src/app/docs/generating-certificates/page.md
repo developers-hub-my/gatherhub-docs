@@ -10,6 +10,21 @@ Generate professional certificates for participants who meet your eligibility re
 
 ---
 
+## Where Certificates Live
+
+**Certificates** is one entry in the event menu, under **Wrap**. It has four tabs:
+
+| Tab | What it's for |
+|-----|---------------|
+| **Settings** | Turn on **Issue certificates for this event** (this also shows Certificates to attendees in the app). Expiry, scoring and QR options sit under **Advanced** |
+| **Templates** | Design the certificate |
+| **Issue** | Issue certificates to participants |
+| **Issued** | See, download or revoke what was issued |
+
+Crew who can only issue certificates see the **Issue** and **Issued** tabs.
+
+---
+
 ## Generation Options
 
 | Option | Use Case |

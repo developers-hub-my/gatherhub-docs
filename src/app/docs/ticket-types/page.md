@@ -27,9 +27,8 @@ To sell one ticket that admits several people, see [Team Pass](/docs/team-pass).
 
 ### Add a Ticket Type
 
-1. Go to your event dashboard
-2. Click **Ticket Types** in the sidebar
-3. Click **Add Ticket Type**
+1. Open your event and click **Tickets & Pricing** in the sidebar (under **Build**)
+2. Click **Add ticket type**. The form opens in a window over the list
 
 {% figure src="/images/guides/08-organiser-add-free-ticket.jpg" alt="Add ticket type form with name, price, early bird price, description and capacity" caption="Adding a free Walk-in / Guest ticket (price 0)." /%}
 
@@ -37,13 +36,16 @@ To sell one ticket that admits several people, see [Team Pass](/docs/team-pass).
 
 ### Ticket Settings
 
+The form has three parts: **Ticket**, **Who can buy?** and **More options**.
+
 | Setting | Required | Description |
 |---------|----------|-------------|
-| Ticket Name | Yes | Ticket name (e.g., "General Admission") |
+| Name | Yes | Ticket name (e.g., "General Admission") |
 | Price (RM) | Yes | Cost per ticket. Set to 0 for a free ticket |
-| Early Bird Price (RM) | No | Discounted price used until the event's early bird deadline |
+| Early bird price (RM) | No | Discounted price used until the event's early bird deadline |
 | Description | No | What's included with this ticket |
 | Capacity | No | Total tickets available. Leave blank for unlimited |
+| People per ticket | Yes | More than 1 makes a [team pass](/docs/team-pass) |
 
 Click **Create Ticket Type** to save.
 
@@ -51,9 +53,9 @@ Click **Create Ticket Type** to save.
 
 Early bird is set per event, not per ticket:
 
-1. Go to **Details** and turn on **Enable Early Bird Pricing**
-2. Set the **Early Bird Deadline**
-3. Give each ticket type an **Early Bird Price (RM)**
+1. On **Tickets & Pricing**, find **Sales settings** below the ticket list
+2. Click **Edit** on **Early bird pricing**, turn on **Enable Early Bird Pricing**, set the **Early Bird Deadline** and click **Save**
+3. Give each ticket type an **Early bird price (RM)**
 
 Until the deadline, tickets with an early bird price sell at that price. After it, the regular price applies.
 
@@ -77,17 +79,40 @@ Until the deadline, tickets with an early bird price sell at that price. After i
 
 When a ticket type's capacity is used up, it shows as **Sold Out** on the event page and can't be selected.
 
-### Per-Ticket Settings
+### Who Can Buy?
+
+Each ticket type is either open or restricted:
+
+| Choice | What happens |
+|--------|--------------|
+| **Anyone** | Every buyer can pick this ticket |
+| **Only verified people** | Buyers prove they belong before they can buy, e.g. with a code sent to their university or company email |
+
+With **Only verified people**, tick one or more ways to verify. You can mix them:
+
+| Option | What it accepts |
+|--------|-----------------|
+| **Malaysian institutions** (Ready-made) | Emails ending `@edu.my`, `@utm.my` or `@usm.my`, so staff and students of Malaysian universities. `gov.my` is left out on purpose |
+| **Add your own email domains** | Type domains such as `umpsa.edu.my, petronas.com` and click **Add**. Subdomains count too (`umpsa.edu.my` also accepts `student.umpsa.edu.my`). The new option appears in the list, already ticked |
+| Other sources | G8Member, Telegram group or document upload, set up under **Verification Sources** |
+
+| Setting | Description |
+|---------|-------------|
+| Tickets per verified person | How many of this ticket one verified person can hold. Blank = no limit |
+| With several ticked | Shown when two or more are ticked: **Passing any one is enough** or **Must pass every one** |
+
+Verification happens when the buyer purchases. A verified ticket is always locked to the buyer, so one eligible person can't buy it for someone who isn't.
+
+{% callout type="warning" title="Wide domains" %}
+Domains such as `gmail.com` or `com.my` let almost anyone in. The form warns you when you type one.
+{% /callout %}
+
+### More Options
 
 | Setting | Description |
 |---------|-------------|
 | Require organiser approval | Registrations land as pending until you approve them under **Registration Approvals** |
-| Eligibility | Buyers must pass one or more verification sources before they can buy this tier. Set **Max per verified person**, whether any or every source must pass, and when to check (**At purchase**, **At check-in**, or **At purchase and check-in**) |
-| Allow transfers | Turn off to name-lock the tier so holders can't transfer their ticket |
-
-{% callout title="Verification sources" %}
-Eligibility needs at least one verification source. If you have none, the form links you to add one first.
-{% /callout %}
+| Allow transfers | Turn off to name-lock the ticket so holders can't transfer it |
 
 ---
 
@@ -111,7 +136,7 @@ Eligibility needs at least one verification source. If you have none, the form l
 | Early Bird Price (RM) | 150.00 |
 | Capacity | 200 |
 
-Turn on **Enable Early Bird Pricing** in **Details** and set the deadline to 2 weeks before the event.
+Turn on early bird under **Sales settings** on **Tickets & Pricing** and set the deadline to 2 weeks before the event.
 
 **VIP**
 | Setting | Value |
@@ -126,7 +151,7 @@ Turn on **Enable Early Bird Pricing** in **Details** and set the deadline to 2 w
 | Ticket Type | Price | Description |
 |-------------|-------|-------------|
 | Professional | RM 300 | For working professionals |
-| Student | RM 150 | Valid student ID required (use **Eligibility** or **Require organiser approval** to screen) |
+| Student | RM 150 | Use **Who can buy? → Only verified people** with **Malaysian institutions**, or **Require organiser approval** to screen |
 | Corporate | RM 250 | For company-sponsored staff |
 
 ---
@@ -135,9 +160,9 @@ Turn on **Enable Early Bird Pricing** in **Details** and set the deadline to 2 w
 
 ### Edit Ticket Types
 
-1. Go to **Ticket Types**
-2. Click **Edit** on the ticket type
-3. Modify settings and click **Update Ticket Type**
+1. Go to **Tickets & Pricing**
+2. Click **Edit** on the ticket type. The form opens in a window
+3. Change what you need and click **Update Ticket Type**
 
 {% callout type="warning" title="Editing after sales" %}
 Price changes only affect future purchases. Tickets already sold keep the price the buyer paid.
@@ -145,7 +170,7 @@ Price changes only affect future purchases. Tickets already sold keep the price 
 
 ### Delete Ticket Types
 
-Click **Delete** and confirm. You can't delete a ticket type that has sold tickets.
+Click the bin icon next to **Edit** and confirm. You can't delete a ticket type that has sold tickets.
 
 ---
 
@@ -182,7 +207,7 @@ Custom fields apply to every ticket type in the event. See [Custom Fields](/docs
 | Level | Where | Description |
 |-------|-------|-------------|
 | Event capacity | **Details** > **Max Participants** | Stops all registration once that many people are confirmed, whatever the ticket type |
-| Ticket capacity | **Ticket Types** > **Capacity** | Stops sales for that ticket type when reached |
+| Ticket capacity | **Tickets & Pricing** > ticket **Edit** > **Capacity** | Stops sales for that ticket type when reached |
 
 Both limits apply. When the event is full, the event page says **This event is full** and no ticket can be picked. Unpaid checkouts don't hold a seat; a seat is taken once the order is paid or the free registration is confirmed.
 

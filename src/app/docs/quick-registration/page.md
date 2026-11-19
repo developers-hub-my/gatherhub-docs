@@ -23,19 +23,19 @@ Without these switches, a visitor who is not signed in sees **Login to Register*
 
 ## Turning It On
 
-1. Open your event and click **Details**
-2. Go to the **Registration** tab
+1. Open your event and click **Tickets & Pricing**
+2. Under **Sales settings**, click **Edit** on **Registration**
 3. Switch on **Quick registration**
 4. To sell paid tickets to guests as well, switch on **Allow guest checkout for paid tickets**
-5. Click **Save Registration Settings**
+5. Click **Save**
 
-{% figure src="/images/guides/07-organiser-quick-registration.jpg" alt="Event Details, Registration tab, with the Quick registration switch and the data and privacy notice field" caption="Details → Registration." /%}
+{% figure src="/images/guides/07-organiser-quick-registration.jpg" alt="Registration settings with the Quick registration switch and the data and privacy notice field" caption="Tickets & Pricing → Sales settings → Registration → Edit." /%}
 
 {% callout title="Guest checkout needs Quick registration" %}
 **Allow guest checkout for paid tickets** is greyed out until **Quick registration** is on. If you turn Quick registration off, paid guest checkout stops too.
 {% /callout %}
 
-The **Data & privacy notice** on the same tab applies to guests as well. When it is set, guests must tick a box agreeing to it before they can register or pay.
+The **Data & privacy notice** in the same window applies to guests as well. When it is set, guests must tick a box agreeing to it before they can register or pay.
 
 ---
 
@@ -43,7 +43,7 @@ The **Data & privacy notice** on the same tab applies to guests as well. When it
 
 By default a quick-registration guest gets in straight away: no verification email, no password email, and they land on their ticket. You can change this under the **Quick registration** switch.
 
-{% figure src="/images/features/quickreg-02-after-registering.jpg" alt="Registration tab with Require email verification, Require guest to set a password, Default password and After registering options" caption="Details → Registration, below Quick registration." /%}
+{% figure src="/images/features/quickreg-02-after-registering.jpg" alt="Registration settings with Require email verification, Require guest to set a password, Default password and After registering options" caption="Registration settings, below Quick registration." /%}
 
 | Setting | What it does | Default |
 |---|---|---|

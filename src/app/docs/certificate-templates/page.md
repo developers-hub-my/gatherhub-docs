@@ -27,8 +27,8 @@ GatherHub's certificate system includes:
 ### Access Template Editor
 
 1. Go to your event dashboard
-2. Click **Certificates** in the sidebar
-3. Click **Template Settings**
+2. Click **Certificates** in the sidebar (under **Wrap**)
+3. Open the **Templates** tab
 4. Click **Create Template** or edit existing
 
 ### Template Components
