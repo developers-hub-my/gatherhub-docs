@@ -214,17 +214,20 @@ No fees are charged for free events.
 
 ### How Payouts Work
 
-1. Payments are collected by BayarCash
-2. Funds are held until settlement
-3. Payouts are made to your bank account
-4. Settlement typically within 3-5 business days
+1. Participants pay through the GatherHub payment gateway (BayarCash)
+2. An order becomes eligible for payout **3 days after the event ends**
+3. You request a payout from **Earnings**. Payouts are not sent automatically
+4. GatherHub reviews, approves and transfers it to your bank account **within 5 business days** of your request
 
-### Payout Schedule
+The platform fee is deducted from each payout. Payments you received directly (manual bank transfer, cash) are not part of a payout, because that money is already with you.
 
-| Type | Timing |
-|------|--------|
-| Regular | Weekly settlements |
-| Express | Next-day (additional fees) |
+### Payout Timeline
+
+| Step | When |
+|------|------|
+| Order eligible | 3 days after the event ends |
+| You request a payout | Any time after that |
+| Approved and transferred | Within 5 business days (Mon–Fri, excluding public holidays) |
 
 ### Viewing Payouts
 
